@@ -1,2 +1,2 @@
 # Library-Management-System
-Commiting by Arpit91
+Committed by Arpit Thakur
